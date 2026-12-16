@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CloudDataGuard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>☁️ CloudDataGuard</h1>
+        <p>Smart Data Redundancy Removal System</p>
+    </header>
+
+    <main class="container">
+
+        <section class="stats">
+            <div class="card">
+                <h3>Total Records</h3>
+                <p id="totalRecords">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Unique Records</h3>
+                <p id="uniqueRecords">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Duplicates</h3>
+                <p id="duplicateRecords">0</p>
+            </div>
+        </section>
+
+        <section class="form-section">
+            <h2>Add New Record</h2>
+
+            <form id="dataForm">
+                <input type="text" id="name"
+                    placeholder="Enter Name" required>
+
+                <input type="email" id="email"
+                    placeholder="Enter Email" required>
+
+                <input type="tel" id="phone"
+                    placeholder="Enter Phone Number" required>
+
+                <button type="submit">Add Record</button>
+            </form>
+
+            <p id="message"></p>
+        </section>
+
+        <section class="records-section">
+            <h2>Stored Records</h2>
+
+            <div id="recordsList">
+                <p>No records available yet.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>CloudDataGuard | CodeAlpha Cloud Computing Internship</p>
+    </footer>
+
+    <script type="module" src="script.js"></script>
+
+</body>
+</html>
