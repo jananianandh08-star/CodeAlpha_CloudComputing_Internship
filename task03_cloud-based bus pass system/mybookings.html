@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Bookings - CloudBus</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<script type="module" src="js/mybookings.js"></script>
+<script type="module" src="js/app.js"></script>
+<script type="module" src="js/bookings-history.js"></script>
+<body>
+
+    <header>
+        <h1>CloudBus</h1>
+        <h2>My Bus Pass Bookings</h2>
+    </header>
+<a href="pass.html">View Digital Pass</a>
+    <main>
+        <h2>Your Bookings</h2>
+         <div id="bookingList">
+         <h3>My Bus Pass Details</h3>
+         <p>Booking details will appear here.</p>
+         <p>Status: Pending</p>
+         </div>
+         <section class="history-section">
+            <h2>My Booking History</h2>
+         <div id="demoBookingList"></div>
+         </section>
+
+        <button onclick="location.href='booking.html'">
+            Book New Pass
+        </button>
+
+        <button onclick="location.href='dashboard.html'">
+            Back to Dashboard
+        </button>
+    </main>
+
+</body>
+</html>

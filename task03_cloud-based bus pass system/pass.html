@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CloudBus Pass</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+</head>
+<script type="module" src="js/pass.js"></script>
+<body>
+
+<header>
+    <h1>CloudBus</h1>
+    <h2>Digital Bus Pass</h2>
+</header>
+
+<main>
+    <div class="pass-card">
+        <h2>BUS PASS</h2>
+        <p>Passenger: <span id="passName">Passenger Name</span></p>
+        <p>From: <span id="passFrom">Starting Point</span></p>
+        <p>To: <span id="passTo">Destination</span></p>
+        <p>Travel Date: <span id="passDate">Travel Date</span></p>
+        <p>Bus Type: <span id="passBus">Bus Type</span></p>
+        <p>Fare: ₹<span id="passFare">0</span></p>
+
+        <p>Pass ID: <span id="passId">Not Generated</span></p>
+        <div id="qrcode"></div>
+
+        <p>Status: <span id="passStatus">Pending</span></p>
+        <p>Pass Status: Pending</p>
+        <p>Pass ID: Not generated</p>
+    </div>
+
+    <button onclick="window.print()">Print Pass</button>
+    <button onclick="location.href='dashboard.html'">Dashboard</button>
+</main>
+
+</body>
+</html>
