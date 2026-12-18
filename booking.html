@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Bus Pass - CloudBus</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<script type="module" src="js/cloud-booking.js"></script>
+
+<body>
+
+    <header>
+        <h1>CloudBus</h1>
+        <p>Online Bus Pass Booking</p>
+    </header>
+  <a href="pass.html">View Bus Pass</a>a>
+    <main>
+        <h2>Book Your Bus Pass</h2>
+
+        <form id="bookingForm">
+
+            <label>Passenger Name</label>
+            <input type="text" id="passengerName" required>
+
+            <label>From</label>
+            <input type="text" id="from" placeholder="Starting place" required>
+
+            <label>To</label>
+            <input type="text" id="to" placeholder="Destination" required>
+
+            <label>Travel Date</label>
+            <input type="date" id="travelDate" required>
+
+            <label>Bus Type</label>
+            <select id="busType" required>
+                <option value="">Select Bus</option>
+                <option value="Ordinary">Ordinary</option>
+                <option value="Express">Express</option>
+                <option value="AC">AC</option>
+            </select>
+            <label>Estimated Fare</label>
+<input type="text" id="fare" value="Select bus type" readonly>
+
+            <button type="submit">Continue Booking</button>
+
+
+        </form>
+    </main>
+
+</body>
+</html>
