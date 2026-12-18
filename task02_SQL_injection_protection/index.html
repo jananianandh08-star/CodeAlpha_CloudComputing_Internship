@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SQL Shield | Injection Protection</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">🛡 SQL SHIELD</div>
+    <nav>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#scanner">Scanner</a>
+        <a href="#login">Login</a>
+    </nav>
+    <span class="status">● SYSTEM ACTIVE</span>
+</header>
+
+<section class="hero">
+    <p class="tag">CYBER SECURITY PROJECT</p>
+    <h1>SQL Injection <span>Protection</span></h1>
+    <p>Detect suspicious inputs and demonstrate secure login validation.</p>
+    <a href="#scanner" class="btn">Start Security Scan</a>
+</section>
+
+<section class="dashboard" id="dashboard">
+    <h2>Security Dashboard</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>System Status</h3>
+            <p class="green">Protected</p>
+        </div>
+        <div class="card">
+            <h3>Total Scans</h3>
+            <p id="totalScans">0</p>
+        </div>
+        <div class="card">
+            <h3>Threats Detected</h3>
+            <p id="threats">0</p>
+        </div>
+        <div class="card">
+            <h3>Safe Requests</h3>
+            <p id="safeRequests">0</p>
+        </div>
+    </div>
+</section>
+
+<section class="scanner" id="scanner">
+    <h2>SQL Injection Scanner</h2>
+    <p>Enter a sample input to check for suspicious SQL patterns.</p>
+
+    <div class="scan-box">
+        <input type="text" id="userInput"
+        placeholder="Enter username or test input">
+
+        <button onclick="scanInput()">Scan Input</button>
+
+        <div id="scanResult" class="result">
+            Waiting for input...
+        </div>
+    </div>
+
+    <div class="examples">
+        <p>Try a test input:</p>
+        <button onclick="setExample('janani123')">Normal Input</button>
+        <button onclick="setExample"(& quot; OR  1 = 1 & quot) "">SQL Test Input</button>
+    </div>
+</section>
+
+<section class="login" id="login">
+    <h2>Secure Login Demo</h2>
+    <div class="login-box">
+        <input type="text" id="username" placeholder="Username">
+        <input type="password" id="password" placeholder="Password">
+        <button onclick="loginDemo()">Login</button>
+        <p id="loginResult"></p>
+        <small>Frontend demonstration only. No real account is created.</small>
+    </div>
+</section>
+
+<section class="logs">
+    <h2>Security Activity Logs</h2>
+    <div class="table-wrap">
+        <table>
+            <thead>
+                <tr>
+                    <th>Time</th>
+                    <th>Input</th>
+                    <th>Result</th>
+                </tr>
+            </thead>
+            <tbody id="logBody">
+                <tr>
+                    <td>--</td>
+                    <td>No activity yet</td>
+                    <td>Waiting</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</section>
+
+<footer>
+    <p>🛡 SQL Shield | SQL Injection Protection System</p>
+    <p>Developed for CodeAlpha Cloud Computing Internship</p>
+    <small>Educational frontend demonstration</small>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
